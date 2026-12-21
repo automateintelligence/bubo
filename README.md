@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/brand/logo.svg" width="160" alt="Bubo logo"></p>
+
 # Bubo
 
 Bubo is a passive code review companion for Codex **and Claude Code** sessions. The idea is simple: while you work, Bubo occasionally mutters one short, pointed observation about something likely to break, drift, or confuse. The note is context only. It does not become work until you explicitly promote it.
